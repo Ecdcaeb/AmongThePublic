@@ -1,4 +1,4 @@
-package {{ package }};
+package mods.Hileb.amongthepublic;
 
 /**
  * Tags storage class, you can change at will
